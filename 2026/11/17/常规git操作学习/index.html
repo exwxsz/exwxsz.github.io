@@ -398,26 +398,13 @@
 		
 		<div class="kira-post-meta kira-rainbow" style="margin:10px 0!important;">
 			<a><i class="kirafont icon-calendar-fill"></i>2026年11月17日</a>
-			<a><i class="kirafont icon-edit-fill"></i>2.8k 字</a>
-			<a><i class="kirafont icon-time-circle-fill"></i>大概 12 分钟</a>
+			<a><i class="kirafont icon-edit-fill"></i>4.4k 字</a>
+			<a><i class="kirafont icon-time-circle-fill"></i>大概 19 分钟</a>
 		</div>
-		<hr>
-<h1 id="Git-新手速成：从-add-commit-push-到撤销后悔药"><a href="#Git-新手速成：从-add-commit-push-到撤销后悔药" class="headerlink" title="Git 新手速成：从 add&#x2F;commit&#x2F;push 到撤销后悔药"></a>Git 新手速成：从 add&#x2F;commit&#x2F;push 到撤销后悔药</h1><blockquote>
+		<blockquote>
 <p>面向只会 <code>git add .</code> &#x2F; <code>git commit -m</code> &#x2F; <code>git push</code> 三件套的新手，讲清楚 Git 的三个区域，以及常用的查看、撤销、回退指令。</p>
 </blockquote>
 <span id="more"></span>
-
-<meting-js
-  server="netease"
-  type="song"
-  id="1919802219"
-  mode="circulation"
-  autoplay="false"
-  mutex="false"
-  listmaxheight="340px"
-  preload="auto"
-  theme="#ad7a86">
-</meting-js>
 
 <h2 id="一、先搞懂三个区域"><a href="#一、先搞懂三个区域" class="headerlink" title="一、先搞懂三个区域"></a>一、先搞懂三个区域</h2><p>Git 的核心其实是三个”地方”，你的文件改动在里面层层流转：</p>
 <figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line">┌─────────────┐   git add .   ┌─────────────┐  git commit  ┌─────────────┐</span><br><span class="line">│   工作区     │ ───────────→ │   暂存区     │ ──────────→  │  提交历史    │</span><br><span class="line">│             │              │             │              │             │</span><br><span class="line">│ 你眼前看到的 │              │ 下次 commit │              │ 一条条提交   │</span><br><span class="line">│ 文件，正在   │              │ 要打包的内容 │              │ 记录，push 后│</span><br><span class="line">│ 编辑的地方   │              │ 清单        │              │ 传到 GitHub  │</span><br><span class="line">└─────────────┘              └─────────────┘              └─────────────┘</span><br></pre></td></tr></table></figure>
@@ -437,7 +424,7 @@
 <h2 id="五、撤销与后悔药（按破坏力从小到大）"><a href="#五、撤销与后悔药（按破坏力从小到大）" class="headerlink" title="五、撤销与后悔药（按破坏力从小到大）"></a>五、撤销与后悔药（按破坏力从小到大）</h2><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line">git restore 文件名            <span class="comment"># 丢弃某文件未提交的改动</span></span><br><span class="line">git restore --staged 文件名   <span class="comment"># 把文件移出暂存区（撤销 git add）</span></span><br><span class="line">git revert &lt;提交哈希&gt;          <span class="comment"># 生成一条&quot;反向提交&quot;抵消某次提交（不改历史，最安全）</span></span><br><span class="line">git reset --soft HEAD~1      <span class="comment"># 撤销最近一次提交，改动保留在暂存区</span></span><br><span class="line">git reset --hard HEAD~1      <span class="comment"># 撤销最近一次提交，改动也删掉（危险！）</span></span><br><span class="line">git reflog                   <span class="comment"># 终极后悔药：看所有操作记录，配合 reset 找回</span></span><br></pre></td></tr></table></figure>
 
 <p>其中 <code>HEAD~1</code> 表示”当前最新提交的上一条”，<code>HEAD~2</code> 就是上上条，以此类推。</p>
-<h2 id="六、删除最新一次提交：两种方式对比"><a href="#六、删除最新一次提交：两种方式对比" class="headerlink" title="六、删除最新一次提交：两种方式对比"></a>六、删除最新一次提交：两种方式对比</h2><p>假设最新提交是 <code>fd74429</code>，想把它删掉，且已经 push 过了：</p>
+<h2 id="六、删除最新一次提交：两种方式对比"><a href="#六、删除最新一次提交：两种方式对比" class="headerlink" title="六、删除最新一次提交：两种方式对比"></a>六、删除最新一次提交：两种方式对比</h2><p>假设最新提交是 <code>abc1234</code>，想把它删掉，且已经 push 过了：</p>
 <p><strong>方式 A：连内容一起丢掉</strong></p>
 <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">git reset --hard HEAD~1</span><br><span class="line">git push --force origin main</span><br></pre></td></tr></table></figure>
 
@@ -448,7 +435,7 @@
 <thead>
 <tr>
 <th></th>
-<th>提交记录 fd74429</th>
+<th>提交记录 abc1234</th>
 <th>磁盘上的文件</th>
 <th>提交后又改了还没 commit 的内容</th>
 </tr>
@@ -471,7 +458,7 @@
 <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">git reset --soft HEAD~1     <span class="comment"># 删提交记录，改动退回暂存区</span></span><br><span class="line"><span class="comment"># 此时可以随便改文件，改好了：</span></span><br><span class="line">git add .                   <span class="comment"># 又改了内容才需要，没改可跳过</span></span><br><span class="line">git commit -m <span class="string">&quot;新的提交说明&quot;</span></span><br><span class="line">git push --force origin main</span><br></pre></td></tr></table></figure>
 
 <p><strong>关于 <code>--force</code> 强推</strong>：它会重写远端历史。个人仓库没问题，多人协作的仓库会把别人的记录搞乱，慎用。</p>
-<h3 id="实战记录：用方式B删除一次已推送的提交"><a href="#实战记录：用方式B删除一次已推送的提交" class="headerlink" title="实战记录：用方式B删除一次已推送的提交"></a>实战记录：用方式B删除一次已推送的提交</h3><p>2026-11-17 真实操作记录。场景：提交 <code>fd74429</code>（”转生恶意王子”，11月16日）不满意，已推送到 GitHub，要用方式B撤回。实际执行的完整指令清单：</p>
+<h3 id="实战记录：用方式B删除一次已推送的提交"><a href="#实战记录：用方式B删除一次已推送的提交" class="headerlink" title="实战记录：用方式B删除一次已推送的提交"></a>实战记录：用方式B删除一次已推送的提交</h3><p>2026-11-17 真实操作记录。场景：提交 <code>abc1234</code>（一次章节更新，11月16日）不满意，已推送到 GitHub，要用方式B撤回。实际执行的完整指令清单：</p>
 <table>
 <thead>
 <tr>
@@ -508,9 +495,9 @@
 <figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">On branch main</span><br><span class="line">Your branch is behind &#x27;origin/main&#x27; by 1 commit   ← 强推前正常，GitHub 上还留着旧提交</span><br><span class="line">Changes to be committed:                           ← 方式B的效果：改动退回了暂存区</span><br><span class="line">    （原提交里的文件全部列在这里）</span><br></pre></td></tr></table></figure>
 
 <p>强推成功后关键输出：</p>
-<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">+ fd74429...65bff6b main -&gt; main (forced update)</span><br></pre></td></tr></table></figure>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">+ abc1234...def5678 main -&gt; main (forced update)</span><br></pre></td></tr></table></figure>
 
-<p>意思是远端 main 从 <code>fd74429</code> 被强制改写为 <code>65bff6b</code>。之后 <code>git status</code> 会显示 <code>up to date with &#39;origin/main&#39;</code>，本地远端完全同步。此时重新提交只需正常 <code>git commit -m</code> + <code>git push</code>，不再需要 force。</p>
+<p>意思是远端 main 从 <code>abc1234</code> 被强制改写为 <code>def5678</code>。之后 <code>git status</code> 会显示 <code>up to date with &#39;origin/main&#39;</code>，本地远端完全同步。此时重新提交只需正常 <code>git commit -m</code> + <code>git push</code>，不再需要 force。</p>
 <h2 id="七、提交说明是可以改的：–amend"><a href="#七、提交说明是可以改的：–amend" class="headerlink" title="七、提交说明是可以改的：–amend"></a>七、提交说明是可以改的：–amend</h2><p>很多人以为 commit 的说明写错了就没救，其实能改：</p>
 <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">git commit --amend -m <span class="string">&quot;新的说明&quot;</span>          <span class="comment"># 改最近一次提交的说明</span></span><br><span class="line">git commit --amend --no-edit             <span class="comment"># 不改说明，只把暂存区内容并入这次提交</span></span><br></pre></td></tr></table></figure>
 
@@ -526,9 +513,6 @@
 <li>做任何危险操作前，先 <code>git log --oneline</code> 记下当前位置。</li>
 <li>出了任何事，<code>git reflog</code> 都能找到回去的路——只要强推之前，本地记录 90 天内都能恢复。</li>
 </ul>
-<h2 id="附：流程图渲染说明"><a href="#附：流程图渲染说明" class="headerlink" title="附：流程图渲染说明"></a>附：流程图渲染说明</h2><p>本文用 ASCII 代码块画图，任何 Markdown 渲染器都能正常显示。如果你的 Hexo 主题支持 mermaid 插件（hexo-filter-mermaid-diagrams），可以把第一节换成：</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">flowchart LR</span><br><span class="line">    A[工作区] --&gt;|git add .| B[暂存区]</span><br><span class="line">    B --&gt;|git commit| C[提交历史]</span><br><span class="line">    C --&gt;|git push| D[(GitHub)]</span><br></pre></td></tr></table></figure>
-<p><img data-fancybox="gallery" data-sizes="auto" data-src="https://api.catcat.li/api/random" alt="随机图片" class="lazyload"></p>
 <h2 id="十、-gitignore：黑名单与白名单"><a href="#十、-gitignore：黑名单与白名单" class="headerlink" title="十、.gitignore：黑名单与白名单"></a>十、.gitignore：黑名单与白名单</h2><p><code>.gitignore</code> 是放在仓库根目录的纯文本文件，每行一条规则，被命中的文件&#x2F;文件夹 git 不再追踪、不会上传。它本身只是普通文件，记事本&#x2F;VS Code&#x2F;<code>touch .gitignore</code> 都能创建，Git 没有”创建 .gitignore”的专用指令。</p>
 <h3 id="基本规则"><a href="#基本规则" class="headerlink" title="基本规则"></a>基本规则</h3><figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line"># 这是注释</span><br><span class="line">git-tutorial.md     # 完整匹配文件名（不会模糊匹配！）</span><br><span class="line">gite/git1/          # 末尾带 / 表示只匹配文件夹，路径以仓库根目录为起点</span><br><span class="line">*.log               # * 通配符：所有 .log 文件</span><br><span class="line">build/              # 只忽略根目录下的 build 文件夹（开头带 / 固定从根目录匹配）</span><br></pre></td></tr></table></figure>
 
@@ -554,13 +538,137 @@
 <p><strong>注意</strong>：白名单只影响”以后新增的文件”。已经被 git 追踪的文件（之前 commit 过的）不管规则怎么写都继续被追踪，想解除还是要走 <code>git rm --cached</code> 那套。</p>
 <h3 id="排查工具：查某个文件被哪条规则命中"><a href="#排查工具：查某个文件被哪条规则命中" class="headerlink" title="排查工具：查某个文件被哪条规则命中"></a>排查工具：查某个文件被哪条规则命中</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">git check-ignore -v 文件路径</span><br><span class="line"><span class="comment"># 输出示例：.gitignore:2:git-tutorial.md	git-tutorial.md</span></span><br><span class="line"><span class="comment"># 含义：第2行的规则 git-tutorial.md 命中了这个文件</span></span><br></pre></td></tr></table></figure>
 
-<h3 id="实战记录：本仓库的-gitignore-检查（2026-11-17）"><a href="#实战记录：本仓库的-gitignore-检查（2026-11-17）" class="headerlink" title="实战记录：本仓库的 .gitignore 检查（2026-11-17）"></a>实战记录：本仓库的 .gitignore 检查（2026-11-17）</h3><p>本仓库（漫画图床）当时用的是黑名单写法：</p>
+<h3 id="实战记录：本仓库的-gitignore-检查（2026-11-17）"><a href="#实战记录：本仓库的-gitignore-检查（2026-11-17）" class="headerlink" title="实战记录：本仓库的 .gitignore 检查（2026-11-17）"></a>实战记录：本仓库的 .gitignore 检查（2026-11-17）</h3><p>本仓库（一个存放图片的仓库）当时用的是黑名单写法：</p>
 <figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">git-tutorial.md</span><br><span class="line">.workbuddy</span><br></pre></td></tr></table></figure>
 
 <p>检查结论：根目录恰好只有 <code>images/</code>、<code>README.md</code>、<code>generate_list.py</code>、<code>git-tutorial.md</code>、<code>.workbuddy</code>、<code>.gitignore</code> 这几样，黑名单正好覆盖了不想传的两样，<strong>当前效果正确，保持不改</strong>。如果哪天根目录开始堆杂东西，就换成白名单写法。</p>
 <p>经验：两种写法没有绝对优劣——根目录干净且内容固定用黑名单，”只允许几样东西”或怕误传用白名单。</p>
-<h2 id="附：流程图渲染说明-1"><a href="#附：流程图渲染说明-1" class="headerlink" title="附：流程图渲染说明"></a>附：流程图渲染说明</h2><p>本文用 ASCII 代码块画图，任何 Markdown 渲染器都能正常显示。如果你的 Hexo 主题支持 mermaid 插件（hexo-filter-mermaid-diagrams），可以把第一节换成：</p>
+<h2 id="十一、一台电脑两个-GitHub-账户：SSH-身份与提交身份"><a href="#十一、一台电脑两个-GitHub-账户：SSH-身份与提交身份" class="headerlink" title="十一、一台电脑两个 GitHub 账户：SSH 身份与提交身份"></a>十一、一台电脑两个 GitHub 账户：SSH 身份与提交身份</h2><p>手里有新旧两个 GitHub 账户时，最容易搞混的就是”我到底用谁的身份在操作”。首先要记住：这里有<strong>两套互相独立</strong>的东西，很多人以为是同一个，其实完全不相关。</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>SSH 身份</th>
+<th>提交身份（commit 署名）</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>决定什么</td>
+<td><strong>谁有权限推送</strong>这个仓库</td>
+<td>这条提交<strong>记在谁名下</strong>（头像、贡献图、作者栏）</td>
+</tr>
+<tr>
+<td>存在哪里</td>
+<td><code>~/.ssh/</code> 里的密钥 + <code>~/.ssh/config</code></td>
+<td><code>git config</code> 的 <code>user.name</code> &#x2F; <code>user.email</code></td>
+</tr>
+<tr>
+<td>怎么看</td>
+<td><code>ssh -T git@github.com</code></td>
+<td><code>git config user.name</code> &#x2F; <code>git log</code></td>
+</tr>
+<tr>
+<td>何时生效</td>
+<td><code>git push</code> &#x2F; <code>git pull</code> 时</td>
+<td><code>git commit</code> 的那一刻</td>
+</tr>
+</tbody></table>
+<p>所以出现”能推上去，但 GitHub 上显示的提交作者是另一个人”是完全正常的——推送靠 SSH 密钥认证，署名靠 git config，两者井水不犯河水。</p>
+<h3 id="先查看现状"><a href="#先查看现状" class="headerlink" title="先查看现状"></a>先查看现状</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line">git remote -v                        <span class="comment"># 远端地址：仓库属于谁、走的是哪种协议</span></span><br><span class="line">git config user.name                 <span class="comment"># 本仓库的提交署名（不带 --global 就是当前仓库）</span></span><br><span class="line">git config user.email</span><br><span class="line">git config --list --show-origin      <span class="comment"># 所有配置 + 来源文件，一眼看出哪条来自全局、哪条来自仓库</span></span><br><span class="line">git <span class="built_in">log</span> --format=<span class="string">&quot;%h | %an &lt;%ae&gt;&quot;</span> -5 <span class="comment"># 最近5条提交的实际作者（历史证据）</span></span><br><span class="line">git shortlog -sne                    <span class="comment"># 按作者统计提交数，看这个仓库有哪些署名</span></span><br><span class="line"><span class="built_in">ls</span> -la ~/.ssh                        <span class="comment"># 有哪些密钥（id_ed25519 / id_rsa ...）</span></span><br><span class="line">ssh -T git@github.com                <span class="comment"># 关键：问 GitHub &quot;我是谁&quot;</span></span><br></pre></td></tr></table></figure>
+
+<p><code>git remote -v</code> 只是看<strong>地址</strong>，地址里的 <code>git@github.com:用户名/仓库.git</code> 那个用户名是<strong>仓库归属</strong>，不是”你登录的身份”。要确认推送时用的身份，只能靠 <code>ssh -T</code>——它成功时会返回：</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">Hi 用户名! You&#x27;ve successfully authenticated, but GitHub does not provide shell access.</span><br></pre></td></tr></table></figure>
+
+<p><code>Hi</code> 后面那个名字才是<strong>真正在认证的 GitHub 账户</strong>。</p>
+<blockquote>
+<p>有个常见误会：以为公钥文件的注释（<code>ssh-ed25519 AAAA... you@example.com</code> 最后那段）代表绑定的账号。<strong>注释只是个标签</strong>，随便写，跟实际绑在哪个 GitHub 账号上没有任何关系。唯一权威的判断依据是 <code>ssh -T</code> 的输出。</p>
+</blockquote>
+<h3 id="切换提交身份（commit-记在谁名下）"><a href="#切换提交身份（commit-记在谁名下）" class="headerlink" title="切换提交身份（commit 记在谁名下）"></a>切换提交身份（commit 记在谁名下）</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># 只改当前仓库（推荐：多账户时每个仓库写自己的）</span></span><br><span class="line">git config user.name <span class="string">&quot;用户名&quot;</span></span><br><span class="line">git config user.email <span class="string">&quot;邮箱&quot;</span></span><br><span class="line"></span><br><span class="line"><span class="comment"># 改全局默认（影响所有没有单独设置的仓库）</span></span><br><span class="line">git config --global user.name <span class="string">&quot;用户名&quot;</span></span><br><span class="line">git config --global user.email <span class="string">&quot;邮箱&quot;</span></span><br><span class="line"></span><br><span class="line"><span class="comment"># 删除某项设置，回退到上一级</span></span><br><span class="line">git config --<span class="built_in">unset</span> user.email</span><br></pre></td></tr></table></figure>
+
+<p>配置优先级：<strong>仓库级（<code>.git/config</code>）&gt; 全局（<code>~/.gitconfig</code>）&gt; 系统级</strong>。所以给单个仓库设过之后，全局怎么改都不影响它。</p>
+<p><strong>最关键的一条</strong>：<code>user.email</code> 必须是该 GitHub 账号<strong>已验证过的邮箱</strong>。GitHub 靠邮箱把提交关联到账号：</p>
+<ul>
+<li>邮箱对得上 → 提交显示你的头像，计入贡献图；</li>
+<li>邮箱对不上 → 提交显示成一个没有头像的陌生名字，贡献图也不计；</li>
+<li>隐私邮箱（形如 <code>12345678+用户名@users.noreply.github.com</code>）也算有效邮箱，可在 GitHub 的 Settings → Emails 里查到。</li>
+</ul>
+<p>改了 config 只影响<strong>以后</strong>的提交，历史提交的作者不会变。想让旧提交也改成新署名（改历史，需强推，谨慎）：</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">git commit --amend --reset-author            <span class="comment"># 只改最近一条，用当前 config 的署名覆盖</span></span><br><span class="line">git rebase -i HEAD~5                         <span class="comment"># 改最近5条：把要改的行标成 edit，逐条 --amend --reset-author</span></span><br></pre></td></tr></table></figure>
+
+<h3 id="切换-SSH-身份（用谁能推）"><a href="#切换-SSH-身份（用谁能推）" class="headerlink" title="切换 SSH 身份（用谁能推）"></a>切换 SSH 身份（用谁能推）</h3><p><strong>方案一：只换远端地址</strong>（同一把钥匙，只是推到另一个仓库）</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">git remote set-url origin git@github.com:新用户名/仓库名.git</span><br><span class="line">git remote -v                                <span class="comment"># 验证</span></span><br></pre></td></tr></table></figure>
+
+<p><strong>方案二：多把密钥 + <code>~/.ssh/config</code> 主机别名</strong>（两个账号真正分开用）</p>
+<p>这是标准做法。先生成第二把钥匙（第一把保留不动）：</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">ssh-keygen -t ed25519 -C <span class="string">&quot;第二个账号的备注&quot;</span> -f ~/.ssh/id_ed25519_second</span><br></pre></td></tr></table></figure>
+
+<p>把 <code>~/.ssh/id_ed25519_second.pub</code> 的内容贴到<strong>第二个账号</strong>的 GitHub → Settings → SSH and GPG keys → New SSH key。然后编辑（或新建）<code>~/.ssh/config</code>：</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><span class="line">Host github-main</span><br><span class="line">  HostName github.com</span><br><span class="line">  User git</span><br><span class="line">  IdentityFile ~/.ssh/id_ed25519</span><br><span class="line">  IdentitiesOnly yes</span><br><span class="line"></span><br><span class="line">Host github-second</span><br><span class="line">  HostName github.com</span><br><span class="line">  User git</span><br><span class="line">  IdentityFile ~/.ssh/id_ed25519_second</span><br><span class="line">  IdentitiesOnly yes</span><br></pre></td></tr></table></figure>
+
+<p>之后远端地址不再写 <code>github.com</code>，而是写别名：</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">git remote set-url origin git@github-second:用户名/仓库.git</span><br></pre></td></tr></table></figure>
+
+<p>验证（两个别名分别对应两个账号）：</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">ssh -T git@github-main      <span class="comment"># Hi 老账户!</span></span><br><span class="line">ssh -T git@github-second    <span class="comment"># Hi 新账户!</span></span><br></pre></td></tr></table></figure>
+
+<p>要点：</p>
+<ul>
+<li><code>IdentitiesOnly yes</code> 必加。不写的话 ssh 会把手上的钥匙挨个试一遍，<strong>第一把能通的就用</strong>，很容易推成另一个账号。</li>
+<li><code>Host</code> 后面的名字是自己起的，随便叫（<code>github-work</code>、<code>github-a</code> 都行），它只是本地别名，不影响 GitHub。</li>
+<li>想临时用某把钥匙推一次，不改配置也行：</li>
+</ul>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">GIT_SSH_COMMAND=<span class="string">&quot;ssh -i ~/.ssh/id_ed25519_second&quot;</span> git push origin main</span><br></pre></td></tr></table></figure>
+
+<p><strong>方案三：<code>gh auth switch</code>（如果你装了 GitHub CLI）</strong></p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">gh auth status          <span class="comment"># 看登录了哪几个账号</span></span><br><span class="line">gh auth switch          <span class="comment"># 在多个账号间切换</span></span><br></pre></td></tr></table></figure>
+
+<p>注意这只影响 <code>gh</code> 命令和 HTTPS 凭据，<strong>不影响 SSH 密钥</strong>，别和上面两套混为一谈。</p>
+<h3 id="顺带：HTTPS-和-SSH-是两条路"><a href="#顺带：HTTPS-和-SSH-是两条路" class="headerlink" title="顺带：HTTPS 和 SSH 是两条路"></a>顺带：HTTPS 和 SSH 是两条路</h3><figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">SSH 地址：  git@github.com:用户名/仓库.git</span><br><span class="line">HTTPS 地址：https://github.com/用户名/仓库.git</span><br></pre></td></tr></table></figure>
+
+<p>HTTPS 走的是账号密码&#x2F;Personal Access Token（Windows 上通常由凭据管理器自动记住），SSH 走密钥。<code>git remote -v</code> 一眼能分辨。两个账户混用时，最容易出现”HTTPS 缓存的是老账户 token，SSH 用的是新账户密钥”，导致同一个仓库有时能推有时不能推。</p>
+<h3 id="实战记录：本机的双账户诊断（2026-12-04）"><a href="#实战记录：本机的双账户诊断（2026-12-04）" class="headerlink" title="实战记录：本机的双账户诊断（2026-12-04）"></a>实战记录：本机的双账户诊断（2026-12-04）</h3><p>排查结果：</p>
+<table>
+<thead>
+<tr>
+<th>检查项</th>
+<th>实际值</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>git remote -v</code></td>
+<td><code>git@github.com:你的用户名/你的仓库.git</code></td>
+<td>仓库归属「你的用户名」，走 SSH 协议</td>
+</tr>
+<tr>
+<td><code>git config user.name/email</code>（全局+本仓库一致）</td>
+<td><code>你的用户名</code> &#x2F; <code>you@example.com</code></td>
+<td>提交署名是「你的用户名」</td>
+</tr>
+<tr>
+<td><code>git log --format</code> 最近5条</td>
+<td>全部一致，没有混署名</td>
+<td>历史提交作者统一</td>
+</tr>
+<tr>
+<td><code>ls ~/.ssh</code></td>
+<td>只有 <code>id_ed25519</code>（生成于12月3日），<strong>无 <code>config</code> 文件</strong></td>
+<td>只有一把钥匙，没有多账户分流</td>
+</tr>
+<tr>
+<td>公钥注释</td>
+<td>指向”新账户”的邮箱</td>
+<td>注释指向新账户，但注释≠绑定账号</td>
+</tr>
+</tbody></table>
+<p>结论：<strong>SSH 密钥属于新账户，提交署名仍是老账户</strong>，两套身份确实不一致。因为没有 <code>~/.ssh/config</code>，所有 <code>git@github.com</code> 的仓库都只能用这一把钥匙，无法按仓库切换。</p>
+<p>如果要统一，按需求二选一：</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># A. 想让提交也记到新账户名下（改署名，只影响以后的提交）</span></span><br><span class="line">git config --global user.name <span class="string">&quot;新账户用户名&quot;</span></span><br><span class="line">git config --global user.email <span class="string">&quot;新账户已验证的邮箱&quot;</span></span><br><span class="line"></span><br><span class="line"><span class="comment"># B. 想两个账户并存、按仓库切换（建 config 别名，见上文方案二）</span></span><br></pre></td></tr></table></figure>
+
+<p>若要把历史提交也改成新署名，用 <code>git rebase -i</code> + <code>--reset-author</code>（小范围）或 <code>git filter-repo</code>（大范围），都会改写历史、需强推，动手前先备份。</p>
+<h2 id="附：流程图渲染说明"><a href="#附：流程图渲染说明" class="headerlink" title="附：流程图渲染说明"></a>附：流程图渲染说明</h2><p>本文用 ASCII 代码块画图，任何 Markdown 渲染器都能正常显示。如果你的 Hexo 主题支持 mermaid 插件（hexo-filter-mermaid-diagrams），可以把第一节换成：</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">flowchart LR</span><br><span class="line">    A[工作区] --&gt;|git add .| B[暂存区]</span><br><span class="line">    B --&gt;|git commit| C[提交历史]</span><br><span class="line">    C --&gt;|git push| D[(GitHub)]</span><br></pre></td></tr></table></figure>
+
 <p><img data-fancybox="gallery" data-sizes="auto" data-src="https://api.catcat.li/api/random" alt="随机图片" class="lazyload"></p>
 
 	</article>
