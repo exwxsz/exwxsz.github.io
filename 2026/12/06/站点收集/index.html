@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html 
+	lang="zh-CN">
+	<head>
+		<meta charset="UTF-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		
+<link rel="stylesheet" href="/css/layout.css">
+
+		
+		<title> 站点收集 -  SanaMeowのBlog</title>
+		<!-- <link rel="stylesheet" href="https://unpkg.com/mdui@1.0.2/dist/css/mdui.min.css" /> -->
+		<!-- <script src="https://unpkg.com/mdui@1.0.2/dist/js/mdui.min.js"></script> -->
+		
+<link rel="stylesheet" href="/lib/mdui/mdui.min.css">
+
+		
+<script src="/lib/mdui/mdui.min.js"></script>
+
+		<!-- lazyload -->
+		
+<script src="/lib/lazysizes.js"></script>
+
+		<!-- smooth-scrolling -->
+		
+<script src="/lib/smooth-scrolling.js"></script>
+
+		<!-- highlight -->
+		
+<link rel="stylesheet" href="/lib/highlight/atom-one-dark.min.css">
+
+		
+<script src="/lib/highlight/highlight.min.js"></script>
+
+		<!-- 预置 kiraicon -->
+		
+<link rel="stylesheet" href="/lib/iconfont/iconfont.css">
+
+		
+			<link rel="stylesheet" href="//at.alicdn.com/t/c/font_5170359_ng8cyl192n9.css" crossorigin />
+		
+		<link
+			rel="shortcut icon"
+			href="/images/favicon.ico"
+			type="image/x-icon"
+		/>
+		
+<link rel="stylesheet" href="/deps/css/APlayer.min.css">
+
+		
+			
+				
+<link rel="stylesheet" href="/style.css">
+
+			
+				
+<link rel="stylesheet" href="/custom.css">
+
+			
+		
+		
+<script src="/deps/js/APlayer.min.js"></script>
+<script src="/deps/js/Meting.min.js"></script>
+
+	<meta name="generator" content="Hexo 8.1.2"><link rel="alternate" href="/atom.xml" title="SanaMeowのBlog" type="application/atom+xml">
+<script>window.POPUP_CONFIG = {"title":"欢迎访问本站,急需大米救助谢谢喵","content":"求求你了喵","images":["/images/zanzuma.png"],"confirmText":"大发慈悲地赏","cancelText":"狠心护食不给","width":"480px","maxWidth":"600px","storageKey":"hexo_popup_counter","showOnce":true};</script><link rel="stylesheet" href="/css/popup.css"></head>
+
+	<body>
+		<div
+			class="kira-background"
+			style="background-image: url('/images/主题图.jpg')"
+		></div>
+		<div class="kira-header">
+    <a
+        class="kira-drawer-button mdui-ripple"
+        title="导航栏"
+        onclick="document.querySelector('.kira-sidebar-modal').classList.add('show');document.querySelector('.kira-sidebar#sidebar').classList.add('show');"
+    >
+        <i class="kirafont icon-menu"></i>
+    </a>
+    <a href="/" title="SanaMeowのBlog">
+        <img
+			src="https://www.mikupara.com/vertical_pics/128447532_p0.jpg"
+			alt="SanaMeow"
+		/>
+    </a>
+</div>
+		<div class="kira-body">
+			<div class="kira-sidebar" id="sidebar">
+	<div class="kira-avatar mdui-ripple">
+		<a target="_blank" rel="noopener" href="https://www.mikupara.com/vertical_pics/128447532_p0.jpg" title="SanaMeow">
+			<img
+				src="https://www.mikupara.com/vertical_pics/128447532_p0.jpg"
+				alt="SanaMeow"
+			/>
+		</a>
+	</div>
+	<div class="kira-count">
+		<div><span>文章</span>25</div>
+		<div><span>标签</span>5</div>
+		<div><span>分类</span>0</div>
+	</div>
+	<div class="kira-list">
+		
+		<a
+			class="kira-list-item mdui-ripple false"
+			href="/"
+			title="回到首页"
+		>
+			<i
+				class="kirafont
+					
+						icon-home
+					"
+			></i>
+			<div class="kira-list-item-content">
+				回到首页
+			</div>
+		</a>
+		
+		<a
+			class="kira-list-item mdui-ripple false"
+			href="/archive.html"
+			title="文章归档"
+		>
+			<i
+				class="kirafont
+					
+						icon-container
+					"
+			></i>
+			<div class="kira-list-item-content">
+				文章归档
+			</div>
+		</a>
+		
+		<a
+			class="kira-list-item mdui-ripple false"
+			href="/about.html"
+			title="关于本人"
+		>
+			<i
+				class="kirafont
+					
+						icon-user
+					"
+			></i>
+			<div class="kira-list-item-content">
+				关于本人
+			</div>
+		</a>
+		
+		<a
+			class="kira-list-item mdui-ripple false"
+			href="/friends.html"
+			title="拼好站"
+		>
+			<i
+				class="kirafont
+					
+						icon-team
+					"
+			></i>
+			<div class="kira-list-item-content">
+				拼好站
+			</div>
+		</a>
+		
+		<a
+			class="kira-list-item mdui-ripple false"
+			href="/atom.xml"
+			title="RSS订阅"
+		>
+			<i
+				class="kirafont
+					
+						icon-dingyue
+					"
+			></i>
+			<div class="kira-list-item-content">
+				RSS订阅
+			</div>
+		</a>
+		
+		<a
+			class="kira-list-item mdui-ripple false"
+			href="/pan.html"
+			title="网盘链接转换"
+		>
+			<i
+				class="kirafont
+					
+						icon-wxbgongju
+					"
+			></i>
+			<div class="kira-list-item-content">
+				网盘链接转换
+			</div>
+		</a>
+		
+		<a
+			class="kira-list-item mdui-ripple false"
+			target="_blank" rel="noopener" href="https://sanalist.zeabur.app/"
+			title="sana资源盘"
+		>
+			<i
+				class="kirafont
+					
+						icon-logo
+					"
+			></i>
+			<div class="kira-list-item-content">
+				sana资源盘
+			</div>
+		</a>
+		
+		<a
+			class="kira-list-item mdui-ripple false"
+			target="_blank" rel="noopener" href="https://exwxsz.github.io/ncm-converter/"
+			title="ncm格式转换"
+		>
+			<i
+				class="kirafont
+					
+						icon-yinle
+					"
+			></i>
+			<div class="kira-list-item-content">
+				ncm格式转换
+			</div>
+		</a>
+		
+	</div>
+	<aside id="kira-sidebar">
+		
+			<div class="kira-widget-wrap">
+	<div class="kira-widget kira-social">
+		
+			<a
+				class="mdui-ripple"
+				href="https://space.bilibili.com/427595734"
+				target="_blank"
+				mdui-tooltip="{content: '哔哩哔哩'}"
+				style="color: #e76a8d; background-color: rgba(231,106,141,.15);"
+			>
+				<i
+					class="kirafont
+					
+						icon-bilibili
+					"
+				></i>
+			</a>
+		
+			<a
+				class="mdui-ripple"
+				href="https://github.com/exwxsz"
+				target="_blank"
+				mdui-tooltip="{content: 'GitHub'}"
+				style="color: #191717; background-color: rgba(25,23,23,.15);"
+			>
+				<i
+					class="kirafont
+					
+						icon-github
+					"
+				></i>
+			</a>
+		
+			<a
+				class="mdui-ripple"
+				href="https://steamcommunity.com/profiles/76561199077601799/"
+				target="_blank"
+				mdui-tooltip="{content: 'steam'}"
+				style="color: #a50f0f; background-color: rgba(165,15,15,.15);"
+			>
+				<i
+					class="kirafont
+					
+						icon-steam1
+					"
+				></i>
+			</a>
+		
+	</div>
+</div>
+
+		
+			
+	<div class="kira-widget-wrap">
+		<div id="randomtagcloud" class="kira-widget tagcloud kira-rainbow">
+			<a href="/tags/%E4%B8%AA%E4%BA%BA%E5%88%9B%E4%BD%9C/" style="font-size: 13.33px;">个人创作</a> <a href="/tags/%E5%8A%A0%E5%AF%86%E5%86%85%E5%AE%B9/" style="font-size: 10px;">加密内容</a> <a href="/tags/%E6%8A%80%E6%9C%AF%E5%88%86%E4%BA%AB/" style="font-size: 20px;">技术分享</a> <a href="/tags/%E6%9D%82%E8%B0%88%E4%B8%8E%E5%8F%91%E7%94%B5/" style="font-size: 13.33px;">杂谈与发电</a> <a href="/tags/%E8%B5%84%E6%BA%90%E5%88%86%E4%BA%AB/" style="font-size: 16.67px;">资源分享</a>
+		</div>
+		
+	</div>
+
+
+		
+			
+	<div class="kira-widget-wrap">
+		<h3 class="kira-widget-title">
+			文章归档
+		</h3>
+		<div class="kira-widget">
+			<ul class="archive-list"><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/">2026</a><span class="archive-list-count">25</span></li></ul>
+		</div>
+	</div>
+
+
+		
+			
+		
+	</aside>
+	<div class="kira-copyright">
+		&copy; 2026
+		<a href="/">SanaMeow</a>
+		Powered by <a href="http://hexo.io/" target="_blank">Hexo</a> &
+		<a href="https://github.com/ch1ny/kira-hexo/" target="_blank">Kira-Hexo</a>
+		<br />
+		
+		search<div style="text-align:center;margin-top:5px;font-size:12px;color:#888;line-height:1.6"><div>🍀 已运行 <strong id="sidebar-days" style="color:#e67e22;font-weight:600">0</strong> 天</div></div><script>document.addEventListener("DOMContentLoaded",function(){const t=new Date("2026-01-27T00:00:00+08:00");function e(){const e=new Date,n=Math.abs(e-t),o=Math.floor(n/864e5);document.getElementById("sidebar-days").textContent=o}e(),setInterval(e,864e5)})</script>
+	</div>
+</div>
+<div
+	class="kira-sidebar-modal"
+	id="sidebar-modal"
+	onclick="(function(self) {
+		self.classList.remove('show');
+		document.querySelector('.kira-sidebar.show#sidebar').classList.remove('show');
+	})(this)"
+></div>
+			<div class="kira-content">
+				<div id="kira-top-header"></div>
+				<div class="kira-main-content">
+					
+<link rel="stylesheet" href="/css/kira-image.css">
+
+
+<script src="/js/kira-image.js"></script>
+
+<div class="kira-image">
+    <div class="kira-image-modal">
+        <div class="kira-image-header">
+            <div class="kira-image-counter"></div>
+            <div class="kira-image-title"></div>
+            <div class="kira-image-operation">
+                <div class="kira-image-operation-button" id="kira-image-operation-button-zoom">
+                    <i class="kirafont icon-zoom-in"></i>
+                </div>
+                <div class="kira-image-operation-button" id="kira-image-operation-button-close">
+                    <i class="kirafont icon-close"></i>
+                </div>
+            </div>
+        </div>
+        <div class="kira-image-container">
+            <div class="kira-image-prev-button-panel">
+                <div class="kira-image-exchange-button">
+                    <i class="kirafont icon-left"></i>
+                </div>
+            </div>
+            <div class="kira-image-list">
+                <div class="kira-image-prev">
+                    <img />
+                </div>
+                <div class="kira-image-now">
+                    <img />
+                </div>
+                <div class="kira-image-next">
+                    <img />
+                </div>
+            </div>
+            <div class="kira-image-next-button-panel">
+                <div class="kira-image-exchange-button">
+                    <i class="kirafont icon-right"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+	
+<link rel="stylesheet" href="/css/kira-code-copy.css">
+
+	
+<script src="/js/kira-code-copy.js"></script>
+
+
+<div class="kira-post">
+	<article>
+		
+		<div class="kira-post-cover">
+			<img
+				data-src="/images/主题图.jpg"
+				data-sizes="auto"
+				alt="站点收集"
+				class="lazyload kira-post-cover-image disabled-kira-image"
+			/>
+			<h1>站点收集</h1>
+		</div>
+		
+		<div class="kira-post-meta kira-rainbow" style="margin:10px 0!important;">
+			<a><i class="kirafont icon-calendar-fill"></i>2026年12月06日</a>
+			<a><i class="kirafont icon-edit-fill"></i>9 字</a>
+			<a><i class="kirafont icon-time-circle-fill"></i>大概 1 分钟</a>
+		</div>
+		<div class="hbe hbe-container" id="hexo-blog-encrypt"
+     data-hbe-format="4"
+     data-wpm="你是卧底喵"
+     data-whm="你是卧底喵"
+     data-salt="880b4135fdefff050c0652a0553d3de0fd99b1e03a19cdb49e2f9c09bb34516c"
+     data-nonce="1867efb122abef2a39379c60"
+     data-kdf-iterations="250000"
+     data-auto-save="false">
+  <script id="hbeData" type="hbeData">
+    71d8b1b45e64bbc191de8ca69f9266719280b50214dec75ddf6e53f891fa7e9b5ba042bec2ad705f7e7d64c202cb8fc36579855ffbbc7003058616e7acd2e0d3356bc831004a83668a0eb182beb5cf4794620056295f99558b26d6cfaa8b30209d6685058ab3c2dea17339e96b8e74a2a17a94725d445bdc88a5074798d084f964675035baf2b901940bbd552daaa6a4aca9f90fa53915da8faed710e4ce36a2214bf0a3c20a868b6abbe41435165b38f72a54ed5bf3ef7a82c07aa5c6bfafcf1aa25901b01226c46810dac0adaf261431376ccd8a8b1af53eee57b3410fe3bf04d29d14e0f9dfdc544b42fd49ae7dfda18c953c525e8ba1a326d5946af3ad935b55582456117c1fb201a309b1c2da7b0f91aa04eb2c02921995271e8dd1495ea2516eb76d2422195a9f76003ceac3c74359acf73d847d667405563acea9213ba5750033fd836b2e00b7fc659e02ba02eb4fd8fc694ac751d86531f62ab65269cfcb8a7fcf079c68a25c69eaf10021e328e13f2c90f1700b7a519f207894c93371d70de016ffbdbab4fc9b854d9f82d50373408c42effa48dfd7bb142571ace5783d9428d321eee9ff0cca68f320c3d1f378d41f4c0464035bdcb77725fc43513deab792b2513bdb64bcb81299534aa02d7fc9aecee5bb9131a5d7c1bb29e3edd79f1350eab75872a5873103b9702963e7beb499d368092f499bf82ededaa1aa86b1a200e1472d2e821bac3676415aa456f8cd08bb4e55a3b3bd7f4ec3fd431fb00c08938a68e3dadd9bc1b51c4c818577a62d64b102e5eb257cae8188986296fd8482388ccc69312f501d24f57c1af8532de01450c70467bf4f08e4353a1ed9bf3e3df12283c2f40b55e2ff18bfbb7946950a6490074f43334572020b26cd02868a6fb3e5a2e6f19886fe6a7644d842ad5b0007df091683b480558ecd9f9eb2e4cc60cc4af17310b12ee7f223cd85f90ccd30791baf3c498a87519288f05ec80afd7b6f879f17f25a378bc132cc77e72be9dbe6457a08eb9d2ee55e2fd6500866cf38177e51a265965cca8fe7aa458daeccc4b9e95c182bfcc593a280b57ffbb99dd5df996cb43101dd3dbff7e2cf71b6d8d2a7c0b877e07b0e2e197f016b5f18d56801711479db56fe82c8112877320671a041f2d81d070cbe365fbf359a42aed8bcda1c5ac2c4a36824372f9d36259652c5beb926fefe2efbc374e8e65851918116066fc512bb6691772b3446218a23964ec41dcd0529a95668b5957420ec9819a7091478a4c2f1e2262d8bc7dbc4428677b61fd14717b2207372a7aa67212218364fd1d4d351353d7d1b7e70eb5120458b58ebec5458a040377847b2d808a50ac383894933cc6c8826db35a07e03e762bfc4418bfe88ebf00a46dddd7e98b965c3f9877dfcb1a007bc4545216bb6dcaafc1b3178277d533e209c804632ec7c78e54adf79125e0d9ac8975d6b856567ee17e568655d21abb415d18dcf884114933b2ae4a79afbdf707ba5d58f97f1e09f0b68c4f3595ef34a7f0d67a3502d186d3211dc2b6e954a92d4fe5cd4d61892a1ce016cbe50d6255fac7b3de92cf9a16a27a81adda3c4d918f079204deb5deb8ab5ea7634b63acbdf52d54c0f11498a3a9005710961880f1ac46f592e78643d69bc95751b721b1b1d18c26b0e1edb2016ca26d60905131a3b4f0ab0cf2589a6180200fe0a46ba7505d5c39013a065465e528c8d91a1953f74e61fe4569d2c7dfb7f924a725bcf5180237338115d4acf862c789062bd9228a8e3064a4d837015b6f2c56081e05badf79fceb4e4d839ffa9cd9d1b6055779f521cd52384b66e6055151acc56d84a4bdb05f0aca8e62fd8395d9b4caf708395c874be384d360fb2e7f93df85af5aba77c03441f21a6597a750adc5fe2fc03a74de51f26313b916e8d5bc44842335ff8c002ad57503dbaccb78d2a9639c156030196e19aa4f66460470c6993011d4fa69a0815007a540622b4b1094b54881d845ae90fd1fc2a6a11a845073f9f4b1e013dcdd6977342444bf584b2266b75f700c6431d0eac5d4a71c29d4badd64e74435ad1e3db5cd8a5c2e5d88228530837a63894cca6479f5be3a27d1668245b7fc84a9cd5129a488feacdc1d0bb0cfdda3bb6e6609a72a2d8f62ceb5bd31ab67afe02175d444669135e29dc0fbe4a257a578450f4326905804db6a2d874c0d225f92a3a4e6d12aceb7f76cfc9eace1abae119b339753755fc9d90d1d9d391cfc0ecf3305b2b5da8f982aed757301ee4a286a1a67424122c20f1837b4fbf2cff955cb68f251547ccf8fc18103d2f71c17897cb8ac5ee7af48c7b22d408006ebac4f35db36e43260daf99a75c2034a8ea9a0bda648e936b83641fee3d41204b4f245321ee7197d77bf4d1707bc05577aae9f7b3052c9a269dd5941a7105cda03cf5490a914f3444dda2f642ec26049c1528b8ffe6368ccab6bd8f059af0dc3155299672f65a8a39ebc5ec5cbc7b51e7bdd70e7cb68eaaaebc400f28ec038341105e6e1ad8e34d8f62f0788b0819e82aaa2aafb6f61a539b9bffff4ba585e2415131faa8d4b89b4ce54acd99b214298211754ef71fd81abab0cde3bfc72b9fa1fe8b43679f5cf4665f09890ae35dd5434d4891f5bab7473c043aecc2ac2e11577ab018e1833ae24936cf45b7d5d77c8681c603dea2101782cf1fdb0fcec12fba787850c967cf95e107e58e51623a167285f0e873677c684a8f218440c6f1fcb26ecba443c04235560a984b63dd6b6dbd5b29898c5f29ee9e280e02fcd396aa65e1d1462913737c6b96fa6407166b6f431e95d3a763506643f22823b3b3535553214854b34df3feeda6046152ed9b092965583819e615db7238639e78966599f10c001bf75d8308208754f3b760a35392390965737f25a103c99f163c7e18450d88e840df9bcc4c9cf66e4e73aadf47c1c7abf85c7689ebf44714bf65c170cbf9a39e51373c9455d3ef54d1b03d07e4cd96974ccafd8bb66cedf5291d9d3e33bf0d5323e923d923d1afb4e4aaa6ac464fec7884184b10c35df7c967d67578cbfe45c4f141c373c19c10b0585e1f16f49f5e97cd2126e11a427e4285b7cb2b67b1ec60f193fc08616d62cf387ff50f19757fd13abe6e6abb44a2a07d6fcaaccebab4ff2f0096cbf2244c8763201ced5f0c64b36f5d5bfecd835a366ec00d91bb2dbbe06cb52ce844f6940430afa82f28013f8314c3f2fa55373b326ddf306bc8718dfa14b599ac177bd8c5d84d7d3d43f853cd8b066e5ea7c1c1b240ab4aee92aae9b1e1bbdd1c7c5de448a676fbab485bd707fabf5cde107fa81c3cf554acc12c61d0055cc6103d463482757ef5dc952c04a6f2e6532e370f831c10dea2ef6d63466326688cb45c7bfa03dee1b8c1a52acf46a2c4555d1fd44af24887f3ef806b714e49aee66f4b8149f3fffa789806544a6b76979b1d947618cf3ea4655acdfd5540baa54829167c625c4caeedd46a1b135912ff7166ebfec9ee8a358e7b213d985efe37890b62cb4e4b330e7b54f925543ca50a70a87e0957f26e71e3e355fa6fde1470b0bfb266325a52ef72ddec8646af2b1a801c43fe5e3daa239a952e3299fba5406f523cc4b3ea4fa25e6beb2ca44c840c2a4e0b968d9e3fb4c7baa9dc2c9fae2b4fc5e2bff4c192eaa4e8d405c02cfce9aafbb5731bbe7a5b0c07042c2a9447ceb4131c62379962345200e84ec1fdb11d880dd05f2aea011d5ab60b0db1682e00d0eecb349440b287dbc2f792f4e9b55ceacdd0becd456ee0e78dc85175dc516335bd980b382ae0d2c4611062423a4700415e406e26a2b89efc03b768edbb08e8011b031aaae0d00cbd7dec234651247655b6df0771a0791881db03feff89f8ea879673a5e3a5d352369acd23fa9b18cb962d41dc7cfd438509a6dc91127433a6dcd0df682eed1bded8e8f5dc44c46e25a8317427bd60f22860465a7a5f38ae170e9d2123b030f46f844a725022809b0869831059708384b6d21c55f045141ea5d4642fafaf0f74756343f82bfcd8b5513860548f8e73b4dd8f026212ab5be8a4e2d7623671b3bacb1544b51981570842fb5184123fdcb571ba452fdcc4ca83f81020a9a8b9e4f01e45d66edd7d304c8d5aaac81c51723d3bd4e802516d18c1a84a9d2d4367060c62b74d7e041cabe995026e41e6c35b8f406b5c47ffb655c391efb32594805222163336b7a7a1385472f0e5f82b2b8e115265a121cf121afbe515063316f361fc8fa459c657651459b5649c8758c2dee5ae6d475a5ec80004e927335144b16f4be6c62971143c4fc85abc3b5aadb4aba1c1e8189db51b209e2c092d939135a09d4f075c536c9db359f63fadb725c851ac4d8dad3eef59851467442be8b36aee479394e4c56def2e592f2722782920a19eed364995734d2edd51138bec6cfbe330bc042c922c6ff9694affa67b2bff46a028c7daa81c628b98ed82880c6e5c0a2b8e4879f3e7021be2826c7caec71bb4ca94d5c072db2eab746e2a547757d8d348d52f21a580cc146f8622ebe33020479b175ab1a10d759a5cf3e0281d10e175dbe9440e7496c8563abb1961c7c18113b4d0fafcb85659abd6fbd146216dc56b2126819b6f78df68ae841b4d3a49ed0075751a92d804dbbf3ec8716babc48bd4dcc4ead24d506855e5f8293a66eba767fd6f2a2d881dd28caa84d2f180db500399a16db7ff59388b4be9dd7676d6f96c86d2b522180bcab476ef773ef0de576cfc1df0414f2a461513bac8bcd3c288c47d8405c0478152ab55d344aa182727c69730381bb01ef7b019e7e582d4c60e55ad29bea332a1994e9a604a4fc1bcefb52cfae60b5d9a8de0deceabe5e58ace2737b704b4d5e01f16f7809f4cd495612833a56cc439e3120f91fca639e53348afed43ed79bbf325aac5dfbad4ec8c2e08865a8efe7a3a31b40ad0fb2a134c9845e3cfdcd1a7c141bae3113f227f45b1a25d7d1bf0396ca78db061a5aa8cbb0efb4d0a98ca12cccdee130f8db3e93637bfe3fb698d566b596968d10de40585a5f98bb1da7ecb559c0ffb04707baf6208b99271aba08e7cbbe7f7e0a695f40d774152e2754ec43e8e2dbf83e325029375e44e26d8b4c16711c3bd76e08805884e0f81abd422ff736bf04e9c64765f5961d30e79721c0835ce739c17741f7733d2a3354f05e679f3cf3a429b854c22cb4ec5c6a863995b2eba6258e888f2f3632d921675ae6da2dc03c3f6715381ba95b42ce9ee2436253fe9a00f05d39001dde2fb838e720cc53f341d2793d4d2c5ccd8dd9b9d99ce86589a1d7af79787a777f343aa02256aaed895c09e15c560a075a8218c56fda934a14c1f2fd020d133f56e1e3927ddc290fb488c65efaf964a18982e2aafa5f07bdf2679a6440a333bd266f4c3028a93dd9dec21fff1ae2cb811d7e462e94647945f280dfaaaf8ae96f97b6a857983d96106bb12144fd861f8ae430026237638eeffd1023aacd86a99e20e84b55ac482ebca5e1a6cf1433b88ad568624059daac89964fae7678a382754c1d10f305ded949b560a4a9bc9bc62a5829e84a146ae36d524cbc02364f8cb75e62bced358d640d29b589a6b4c8c87cc06ef082a7afc955b2999fec5032133618caa85c6cc4e58e806bf5fe16ac698b513bb86357e116f0495748d74019d4465decb9e769866f013491a7f180d423eb8b7d4d553088a0e0c17e300610bdf3f78a2a70fc19b83333f29a5b16854def777ef088268e24f29c202212b7985bf5f67df4f8c07c7cc6fa3a2899806240c80d4e00ae9a188ebd663b05534ec78c7468ae289a16b3d001c3148b7ffa2793b6fd33828574eaa930217431f400533aa3b3bddf73ca9899d73242119e79161b1a98875875316f4199782479217633d62b81c50936c9b1fa87a2dd435a1a584827f2df991b6db2c432302d9bf48adcad3c0845b8c088372a0e907a15568035e9ff134d17926644fae70969a26df627a5e83d24907f7a23088ad1947bdc89c419f2d0eb533f3c4a4ad421e4da688f5d321d7ca11a8120b6ab2ee87d396ba15e01505d45575c25b9c3776f4414e5ba3e86e88a9ed88e431c77de833a97cc3e3aa647c62e9568f3e372883450bc30b03f5d5bf6945a99489d7dde91cf6cd7b961371e5cba4777f41ff988b41875baefd9688b7c3dfef2394005793ef752796773cbc651b855f358731a09821d50c3e38bd5966779582843021fddf50568471d9d0805e1e72601d8cf4a526e97f09d0b8124076abaaed3cf8f284fb8ffcb3054ae751422cdd87d49e2f9b796a37eeb8744c691d15f9f161dc6144b69f74ebc415f671888a0930a20063c75667537f9265f58bf75728dc7d5f96b5a0fe158ee536327e26b5efc92305cce538ab610ba6701df610bf26022e7a4d60e7895a64b5fdfcb03c222e54fb822928868ab9284f8831775af85861758f948ed09904e37926340b3b191f03cb7d3c93adb0c60edb0243b0dc4665b50a1b648b18c2d79adbc309ed1d2db9b241fd3a296757374df0269fc0500123652321580bf9060bd13b12eca331ca856a330d5016902cc5404f18cc4a7f5438497f9c49256f715b495a2d73fa4fc0115b8fb02c3882dadfc847207b56f708625fb79644185fe4f418abcd41721f92f99f7bd0e945d48948063036eeca6f95e3168c8b01d62534d73a65387add251695747f73a330df2cfc419ae599c7bfd823ec2640279a9a842a9259e4474398244237d71e783316fdedd9135c5b343ee358135a12e17dce414af91c3048acb8871d3413b0686d13500b2c85a2f1715d09fc702d195a997effe9400d0539ce1654211c47561642bfa9d5b21a358d7d62490255f85895f6943bd90a344849591a5d6efa86ba3fc87f3521a1b7a4dcad5272708e0c26e56fedaec776338b4de8b1b39939bb03f739953b5754d5a8e2f62bb46cd429cf6a19ec35e2a67f9a43ca3d5e2ec84dce975afda8a197c153286d9435860621be650b0cad7c67f4acf3aa09251a0922d08773a6a3a31ca39b08ea6de388c3a42a65db11f36f15f010fb1b107203422d69d5fdbdc4234aa08740f9d470cc221f855787a02da4f2b5277d652e5dfecd498d415179a1eaaee57fa4b104057d7f820421ada5b26dba571459c8d92b1bc12b97985f462cb42bc9da4e03019dbb9ae9f9e8de50436ade7c1808917e23a0b5cd333568a14ab5a450f8a52094e12479003607573af0d5eeba284e6e2b530a9180a35fa51b3aa5905877eebf04a9669824da2e26319adf6fdefa68b086b971f08c08733c9e1d57812e16f7c902357d3e0a2f2a90ede4a7a2c7e92f34abef6c6e12f54789b86ec8d0287d59e4e79ffe1afc3d4dbf076cb5474f817887fb95a6b6e92080393d67a978ce8df7735d4fde79bf5c64903abfd1698aae55f4289bf7c9419b3cac3386be475b63ae873b0ff5084ccc588f419c1824c8ddb6ad2aa84f4f4afaa12b4b012fdbc367839e7a4f0a82192b2ff03497ba2523e0632730694deea3f6bd0695828978129a6e7c9f1dd6f9a2d0f165fd748cb6d37a9d910530ccc043ddfa568f48c0cb307234bf1ce7b90bee0d4fc92e56fb571e55621d33ab14e81fbf99509235c9c8dc355aaf90801b5e3ddc76182233d0c043a057d6f0c7f059520cf4d385d700b63159e8b62d6f1a85d2f7c874d26e6f408ee4de927bf8351ddd451d1624970e313af0968f33219a0c79def086875ceb1043207490ef647b79d661932a625e2c93fb5f44b6aca9d1439d157e84af1fa9ed591f22b83665ff5623e7c69b3fb390e7c9dccbd1c37406a8f4cb33c0e3d4c200492c1cd91ee78ac57354b7f46511a235988651019dfff52a79d3d23de87f135c7152e15c84ba84ac59db08f08b8bb47d27fd81f36569e3f3b449e1e6a09aa1d0f366c3d2bd7bd98ea38aabe32aabd30531390291a539e56b97da797dd1dd09af5d550383fbaf6910832ecb4658aade8637d79f33006a6c2a0eb29b7002c213a1566b355b053da284f9af26d9f16104ac3615aa4530ee7126700bcb2920e78681a2d496f805245a04b4dcfba7b5880a91a352b298361e41bdd07277837fa40793845c71e8836be3dab2f31769d509c1f48c1c41f62c774a18546bac3f7456b3637d560902a117f4ed2f14feeb80b9984bda5c8318fea5d743dca739a54c279c7580b45a223bc8a10e384a4ed7409f096dfec1b4b72a93c1354e949908e3f164eb469ead546412fa7c2a26748158e7702a975f8c1f641ba91e6703d36e357b15b171c9c1f72ced84816eca62785801982f68996c87cae09d2a5dea800662c2e9acca7da03cc9207d5496c29ac7224778899fab1907a842865c0a7ffc6b5f7c11496e62a7ee78a078640d41f913458c101a1f39672e88412cec17eba34d0c266a2680a07932d7e5f87b861653801dd1d661ac17cb34f308251befaad166416a90187c747e3454e73a821f1fff81b586f440de8cff7d7cf0575c2e7d7b4d2cae0e7f2a23ec1a68c71e7048deef4fd81ee9990ff86e0848989a90bde059a2f1bcbcdbc0b83d7958b103feda94a67df9892ab6e3a47b2e6f54266070ce1175ff1cdc9b9509be00aace6974a1372f0c6f489ee9d3a8f4bd6fb926221261b6e2a48eba3c9ace2213fa024353574d6bf0ae5fd84d06ca20fd8af6a938a354f348cc9b31d45b7f06dfb583e60f0d30969da41ec07bb5ab2286fed88499002633691d5ac7483424430fce8edd187e97ad06643c2827a7fdf04a89902e5d53054e27414facdf65f2270f1c2193b2a0696ad12560147a434a70752d947f747e78c76d956227b5509fa49531ba779880cdd66d52e94b720a2540fbc43a97daa13108a3f19989d2e84af94194410b4faf45b26603ba0f6d79b77116b3c6fcab6295b2066120ecaaebb31ab17f5286ac495688f70b92b500329124bbdb00c6f51f861f82b2f109149ceddf0cbd775df8ab5ff56700e3cc9bec47882a69f5b58e2c278016b9e601c8b006a2211a0cede5ccde9997a69e29200bf481d75899fd2ce6366519aed7b485f2cc5fe96fc51309da81b9432f2ad58b8d1c7529135f136604b07dffd936e8b2c95cd29e4a877b67045d010d75f7f18b4782c7c10e76405c8a9b0ee017a2baa5cea6f19f88c5ecd38cbe4ed237433b4db190d896d8af77bc2f9075477c3cd25baab7bef23f303297622d50f416b01b5710b6a7fe5e52dba668cc2950599fc3b8fc16da61617b75526f1d31b29fe1419d00c9f70d931e3a3eb5fecf05c82fa19c73c9547cf75ced8c24856e53af2d409e98856cb19621fb497994b6a06db2ec29f33191ad1cd5c1cb36a6e25d8655a5c59a4d4404b0b077047a94c0906ba1b89f703b528692ad04aa17622da553a987fe0515de1910a21240cc7e5c1efe9413f6d93a1e93320ac8366f213b0001bb3e04de88b7c538253fb9a1324c24075caa8dff92c70ff1d37f1d13bed7ea92ae11ec8ce08ce5ab615d4818009a415b722526f962130aacf0f93a47d0ce1acffab643d4f865cc02c95ca9e77f853238520cb65d6b6ed3db42caaeede7eaa535f6501cf8dd6c08a404358ca4d681b24dc6209b0fbfe20f5a0c86f9b43ba08d2b1fef313cf24008b7e7f8bcdc59281226ed01bf8899e60eefb87621a9b0b84cc2cf9b9c4ea6f28f58dbe1169b7aae01f1ec7e314ed3bcb671930dcd56e87bcc0df58f8535517baa0125040adc10b07eca7067e728d2b851e27d1cc149dd85b3a16cc76945f5d718e7c91570f4f8a2d670e3702be73b41d8e741c8d3cd840abf8cc2ec73851f017bb9f1af0b1df020ee5d76fe09a894275ee15686d2f5b9431608bcbf4458fc7cf8e388da12a90586bded6cd72b114b3d2d628afcde0560ee540fc488b2e42c466a757bf6fdc0abfb793020bfa975a97525a4c20d5ff4f91009b20348720e9f82782db15256343bf93c7d481c326b424dafe6c640951d0927710b6072c95603349db825f27ec8c1a8
+  </script>
+  <div class="hbe hbe-content">
+    <form id="hbeForm" class="hbe hbe-form">
+      <div class="hbe hbe-input hbe-input-default">
+      <input class="hbe hbe-input-field hbe-input-field-default" type="password" id="hbePass">
+      <label class="hbe hbe-input-label hbe-input-label-default" for="hbePass">
+        <span class="hbe hbe-input-label-content hbe-input-label-content-default">请芝麻开门喵</span>
+      </label>
+    </div>
+      <button class="hbe hbe-button" type="submit">解密</button>
+      <div class="hbe hbe-error" role="alert" aria-live="polite"></div>
+    </form>
+  </div>
+</div>
+<script data-pjax src="/lib/hbe.a3b9f59caa.js"></script><link href="/css/hbe.style.css" rel="stylesheet" type="text/css">
+	</article>
+
+	 
+    <div class="kira-post-copyright">
+        <strong>本文作者：</strong>SanaMeow<br>
+        <strong>本文链接：</strong><a href="https://blog-sana.us.ci/2026/12/06/%E7%AB%99%E7%82%B9%E6%94%B6%E9%9B%86/" title="https:&#x2F;&#x2F;blog-sana.us.ci&#x2F;2026&#x2F;12&#x2F;06&#x2F;站点收集&#x2F;" target="_blank" rel="noopener">https:&#x2F;&#x2F;blog-sana.us.ci&#x2F;2026&#x2F;12&#x2F;06&#x2F;站点收集&#x2F;</a><br>
+        
+            <strong>版权声明：</strong>本文采用 <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/cn/deed.zh" target="_blank">CC BY-NC-SA 3.0 CN</a> 协议进行许可
+        
+    </div>
+
+  
+	<div class="kira-post-nav">
+		<nav class="post-nav">
+			
+		</nav>
+	</div>
+	
+	<div class="kira-post-meta kira-rainbow">
+		
+		
+			<a class="kirafont icon-tag-fill -none-link" href="/tags/%E5%8A%A0%E5%AF%86%E5%86%85%E5%AE%B9/" rel="tag">加密内容</a> <a class="kirafont icon-tag-fill -none-link" href="/tags/%E8%B5%84%E6%BA%90%E5%88%86%E4%BA%AB/" rel="tag">资源分享</a>
+		
+	</div>
+	
+	<div class="kira-post-footer">
+		
+<div id="tcomment"></div>
+<script src="https://cdn.jsdelivr.net/npm/twikoo@1.7.7/dist/twikoo.min.js"></script>
+<script>
+    twikoo.init({
+        envId: 'https://sanatwikoo.netlify.app/.netlify/functions/twikoo',
+        el: '#tcomment'
+    })
+</script>
+
+
+	</div>
+	
+</div>
+
+				</div>
+			</div>
+			<div class="kira-right-column">
+	<a onclick="document.querySelector('#kira-top-header').scrollIntoView({behavior: 'smooth'});" class="kira-backtotop" aria-label="回到顶部" title="回到顶部">
+		<button class="mdui-fab mdui-ripple">
+			<i class="kirafont icon-caret-up"></i>
+		</button>
+	</a>
+</div>
+
+		</div>
+<!-- 初始化 Live2D 看板娘（全自定义版） -->
+    <script>
+     // 1. 定义资源路径（用官方CDN）
+     const live2d_path = 'https://fastly.jsdelivr.net/npm/live2d-widgets@1.0.0/dist/';
+
+     // 2. 封装异步加载资源的方法
+     function loadExternalResource(url, type) {
+      return new Promise((resolve, reject) => {
+       let tag;
+       if (type === 'css') {
+        tag = document.createElement('link');
+        tag.rel = 'stylesheet';
+        tag.href = url;
+       } else if (type === 'js') {
+        tag = document.createElement('script');
+        tag.type = 'module';
+        tag.src = url;
+       }
+       if (tag) {
+        tag.onload = () => resolve(url);
+        tag.onerror = () => reject(url);
+        document.head.appendChild(tag);
+       }
+      });
+     }
+
+     // 3. 加载资源并初始化（这里改你想要的配置！）
+     (async () => {
+      // 避免图片跨域
+      const OriginalImage = window.Image;
+      window.Image = function (...args) {
+       const img = new OriginalImage(...args);
+       img.crossOrigin = "anonymous";
+       return img;
+      };
+      window.Image.prototype = OriginalImage.prototype;
+
+      // 加载样式和核心脚本
+      await Promise.all([
+       loadExternalResource(live2d_path + 'waifu.css', 'css'),
+       loadExternalResource(live2d_path + 'waifu-tips.js', 'js')
+      ]);
+
+      // 🎯 这是自定义配置区！想改什么改什么！
+      initWidget({
+       waifuPath: live2d_path + 'waifu-tips.json',
+       // 🔴 模型CDN（想加更多模型，就把这里改成你自己的模型仓库地址）
+       cdnPath: 'https://fastly.jsdelivr.net/gh/fghrsh/live2d_api/',
+       //修改CDNPath即可
+       cubism2Path: live2d_path + 'live2d.min.js',
+       cubism5Path: 'https://cubism.live2d.com/sdk-web/cubismcore/live2dcubismcore.min.js',
+       // 🔴 工具按钮（你可以加减按钮）
+       tools: ['hitokoto', 'asteroids', 'switch-model', 'switch-texture', 'photo', 'info', 'quit'],
+       // 🔴 允许拖动看板娘（把 false 改成 true！）
+       drag: true,
+       // 日志等级（error/warn/info/trace）
+       logLevel: 'warn',
+      });
+     })();
+    </script>
+	<script src="/js/popup.js" defer></script></body>
+</html>
