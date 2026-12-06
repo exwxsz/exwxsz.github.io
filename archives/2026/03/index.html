@@ -97,7 +97,7 @@
 		</a>
 	</div>
 	<div class="kira-count">
-		<div><span>文章</span>25</div>
+		<div><span>文章</span>23</div>
 		<div><span>标签</span>5</div>
 		<div><span>分类</span>0</div>
 	</div>
@@ -289,7 +289,7 @@
 			
 	<div class="kira-widget-wrap">
 		<div id="randomtagcloud" class="kira-widget tagcloud kira-rainbow">
-			<a href="/tags/%E4%B8%AA%E4%BA%BA%E5%88%9B%E4%BD%9C/" style="font-size: 13.33px;">个人创作</a> <a href="/tags/%E5%8A%A0%E5%AF%86%E5%86%85%E5%AE%B9/" style="font-size: 10px;">加密内容</a> <a href="/tags/%E6%8A%80%E6%9C%AF%E5%88%86%E4%BA%AB/" style="font-size: 20px;">技术分享</a> <a href="/tags/%E6%9D%82%E8%B0%88%E4%B8%8E%E5%8F%91%E7%94%B5/" style="font-size: 13.33px;">杂谈与发电</a> <a href="/tags/%E8%B5%84%E6%BA%90%E5%88%86%E4%BA%AB/" style="font-size: 16.67px;">资源分享</a>
+			<a href="/tags/%E4%B8%AA%E4%BA%BA%E5%88%9B%E4%BD%9C/" style="font-size: 16.67px;">个人创作</a> <a href="/tags/%E5%8A%A0%E5%AF%86%E5%86%85%E5%AE%B9/" style="font-size: 10px;">加密内容</a> <a href="/tags/%E6%8A%80%E6%9C%AF%E5%88%86%E4%BA%AB/" style="font-size: 20px;">技术分享</a> <a href="/tags/%E6%9D%82%E8%B0%88%E4%B8%8E%E5%8F%91%E7%94%B5/" style="font-size: 13.33px;">杂谈与发电</a> <a href="/tags/%E8%B5%84%E6%BA%90%E5%88%86%E4%BA%AB/" style="font-size: 16.67px;">资源分享</a>
 		</div>
 		
 	</div>
@@ -302,7 +302,7 @@
 			文章归档
 		</h3>
 		<div class="kira-widget">
-			<ul class="archive-list"><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/">2026</a><span class="archive-list-count">25</span></li></ul>
+			<ul class="archive-list"><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/">2026</a><span class="archive-list-count">23</span></li></ul>
 		</div>
 	</div>
 
@@ -333,43 +333,6 @@
 				<div id="kira-top-header"></div>
 				<div class="kira-main-content">
 					<div class="kira-posts">
-    
-        <div class="kira-post">
-            <a href="/2026/03/15/%E5%A4%9C%E7%BE%8A%E7%A4%BE%E3%80%8A%E6%AF%8F%E6%97%A5%E4%BA%B2%E5%90%BB%E6%B4%9B%E4%B8%BD%E5%A1%94%E3%80%8B%E4%B8%8A%E7%BA%BFsteam/">
-                
-                <div
-                    class="kira-post-cover mdui-ripple"
-                    style="padding-bottom: '56.25%'"
-                >
-                    <img
-                        data-src="/images/主题图.jpg"
-                        data-sizes="auto"
-                        alt="夜羊社《每日亲吻洛丽塔》上线steam"
-                        class="lazyload kira-post-cover-image"
-                    />
-                    <h1>夜羊社《每日亲吻洛丽塔》上线steam</h1>
-                </div>
-                
-            </a>
-
-            <div class="kira-post-meta kira-rainbow">
-                <a>
-                    <i class="kirafont icon-calendar-fill"></i>
-                    2026年03月15日
-                </a>
-                <a>
-                    <i class="kirafont icon-edit-fill"></i>
-                    89 字
-                </a>
-                <a>
-                    <i class="kirafont icon-time-circle-fill"></i>大概
-                    1 分钟
-                </a>
-            </div>
-    
-            
-        </div>
-        <div class="kira-hr"></div>
     
         <div class="kira-post">
             <a href="/2026/03/14/%E6%B2%89%E7%97%9B%E7%9A%84%E6%95%85%E4%BA%8B--%E6%9C%89%E7%8C%AA%E5%92%AA/">
@@ -449,6 +412,9 @@
 
      // 3. 加载资源并初始化（这里改你想要的配置！）
      (async () => {
+      // 手机端（宽度 ≤ 768px）不加载 Live2D，避免遮挡屏幕下半部分
+      if (window.innerWidth <= 768) return;
+
       // 避免图片跨域
       const OriginalImage = window.Image;
       window.Image = function (...args) {

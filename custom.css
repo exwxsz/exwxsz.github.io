@@ -3,3 +3,4 @@ pre[class*=language-]{background:#282c34!important;border-radius:8px!important;p
 /* 隐藏 hexo-renderer-marked 为每个标题注入的锚点链接（.headerlink）。
    kira 主题给文章内所有 a 标签加了 kirafont 链接图标，会使标题前出现多余的 🔗 图标。 */
 .headerlink{display:none!important}
+
